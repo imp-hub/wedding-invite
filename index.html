@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pedro & Julia — Wedding Invitation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,700;1,500&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="envelope-screen" id="envelopeScreen" aria-label="Virtual invitation envelope">
+        <div class="envelope-card">
+          <p class="envelope-text">Esta invitación es exclusiva para ti</p>
+          <button class="seal" id="openInvite" aria-label="Open invitation">
+            <span>PJ</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="invitation" id="invitation" aria-live="polite">
+        <header class="hero">
+          <img
+            src="assets/hero-placeholder.svg"
+            alt="Bride walking through a stone pathway garden"
+            class="hero-image"
+          />
+          <div class="hero-overlay"></div>
+          <div class="hero-content">
+            <p class="kicker">NOS CASAMOS</p>
+            <h1>
+              <span>Pedro</span>
+              <em>y</em>
+              <span>Julia</span>
+            </h1>
+            <p class="date">MAY 9, 2026</p>
+          </div>
+        </header>
+
+        <div class="content">
+          <section class="block">
+            <h2>Countdown</h2>
+            <div class="countdown" id="countdown">
+              <div><strong id="days">000</strong><span>Days</span></div>
+              <div><strong id="hours">00</strong><span>Hours</span></div>
+              <div><strong id="minutes">00</strong><span>Minutes</span></div>
+              <div><strong id="seconds">00</strong><span>Seconds</span></div>
+            </div>
+          </section>
+
+          <section class="block">
+            <h2>Where We Celebrate</h2>
+            <article class="detail-card">
+              <p class="icon">♡</p>
+              <div>
+                <h3>Finca Comassema</h3>
+                <p>Carretera de Orient, Mallorca</p>
+              </div>
+            </article>
+            <img class="map" src="assets/map-placeholder.svg" alt="Map placeholder for Finca Comassema" />
+          </section>
+
+          <section class="block">
+            <h2>Day Program</h2>
+            <article class="detail-card"><p class="icon">◍</p><p>17:30 Ceremony</p></article>
+            <article class="detail-card"><p class="icon">◌</p><p>18:30 Welcome Cocktail</p></article>
+            <article class="detail-card"><p class="icon">✦</p><p>End of Party</p></article>
+          </section>
+
+          <section class="block">
+            <h2>Important Information</h2>
+            <details>
+              <summary>Dress code</summary>
+              <p>Formal garden attire in soft neutral tones.</p>
+            </details>
+            <details>
+              <summary>Transportation</summary>
+              <p>Shuttle buses will depart from central Palma at 16:30.</p>
+            </details>
+            <details>
+              <summary>Plus one and children</summary>
+              <p>Your invitation indicates reserved seats. This celebration is adults-only.</p>
+            </details>
+          </section>
+
+          <section class="block">
+            <h2>RSVP</h2>
+            <form class="rsvp" action="#" method="post">
+              <label>
+                Full Name
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                Will you attend?
+                <select name="attendance" required>
+                  <option value="">Select an option</option>
+                  <option>Joyfully attending</option>
+                  <option>Regretfully decline</option>
+                </select>
+              </label>
+              <label>
+                Message for the couple
+                <textarea name="message" rows="3" placeholder="Optional"></textarea>
+              </label>
+              <button type="submit">Send RSVP</button>
+            </form>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

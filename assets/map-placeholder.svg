@@ -1,0 +1,7 @@
+<svg width="900" height="460" viewBox="0 0 900 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="460" rx="24" fill="#eef1ec"/>
+  <path d="M76 380C170 270 280 300 354 230C437 151 520 156 611 100C679 58 771 64 850 26" stroke="#a0b1a4" stroke-width="14" stroke-linecap="round"/>
+  <path d="M95 90C210 140 315 120 420 180C533 245 652 229 804 296" stroke="#c0cbbf" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="470" cy="220" r="28" fill="#c98b96"/>
+  <text x="500" y="227" fill="#2f3331" font-size="34" font-family="Inter, sans-serif">Finca Comassema</text>
+</svg>
